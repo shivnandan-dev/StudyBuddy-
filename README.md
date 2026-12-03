@@ -1,5 +1,5 @@
 # StudyBuddy — Study Smart, Not Just Hard.
-Team OPEN MEGA · Shivnandan Kumar · Haldia Institute of Technology · The Code Vibes Hackathon 2.0
+Team OPEN MEGA · Shivnandan Kumar (and my team member Prince kumar and Rishabh singh ) · Haldia Institute of Technology · The Code Vibes Hackathon 2.0
 
 Single-file app (vanilla JS, no build step). Open index.html in a browser.
 
